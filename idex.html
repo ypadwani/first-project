@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html>
+
+<style>
+.ftable, .ftable th, .ftable td {
+  border:1px solid black;
+	}
+
+	.ftable th {
+	text-align:center;
+	}
+    
+    .stable, .stable th{
+    	
+  	border: 1px solid black;
+  	border-collapse:collapse;
+
+    }
+    
+    .ftable tr:nth-child(even){
+    	background-color:yellow;
+    }
+    
+</style>
+
+<body style="border:2px solid Tomato; padding:20px">
+
+<!-- If ever willing to add border and assign a color to is, then about is the way to do so. -->
+
+<hr>
+
+<h1 style="background-color:green; color:yellow; text-align:center" title="this is first heading">Heading</h1>
+
+<p title="this is first para" style="text-align:center">This is my first paragraph.</p>
+
+<hr>
+
+<p title="This is just bold and do not carry any meaning">This text is regular <b>Bold</b> text.</p>
+
+<hr>
+
+<p title="This text is not just bold but also important" style="text-align:right">This text is <strong>Strong</strong> text.</p>
+
+<hr>
+
+<p title="it's what you're stressing when you read it aloud">This is the <em>emphasized</em> text.</p>
+
+<hr>
+
+<p style="text-align:center"><small>This text is smaller than usual.</small></p>
+
+
+<hr>
+
+<p title="remember the tag to hightlight is MARK">This is the way where one can <mark>highlight</mark> text in HTML.</p>
+
+<hr>
+
+<p title="we can also make changes to mark tag by using style attribute" style="text-align:right">This is the way where one can <mark style="background-color:lightgreen;">highlight</mark> text in HTML.</p>
+
+<hr>
+
+<p title="will usually strike a line through deleted text">This is how one can <del>delete a text</del> and add insert something else by using <mark style="background-color:lightblue"><ins><strong>INS tag.</ins></strong></mark></p>
+
+<hr>
+
+<p>If ever willing to write somehting half below the character, just like H<sub>2</sub>O, then the suggeested tag is <b>SUB. </b>Furthermore, the total opposite of this tag is <b>SUP</b> which will make the text appear a character <sup>above</sup>.</p>
+
+<hr>
+
+<p>Now we will use <em>blockquote</em> tag to display quote:
+
+<blockquote>Everyhting happens for a REASON.</blockquote>
+
+</p>
+
+<hr>
+
+<p>If willing to add quotation mark, then avoid using quotation directly instead is the <makr style="background-color:lightpink"><q>Q Tag</q></mark>.</p>
+
+<hr>
+
+<p>Whenever one wants to use abbrevation than opt for <q>abbr title tag</q> over <q>title tag</q>, as the difference is that browser and search engines will teart both the tags differently and abbrevations tag is more reliable. For eample, <abbr title="World Health Organization">WHO</abbr> stands for World Health Organization.</p>
+
+<hr>
+
+<p>If browser supports bi-directional override (bdo), the next line will be written from right to left (rtl):</p>
+
+<bdo dir="rtl">This line will be written from right to left.</bdo>
+
+<hr>
+
+<img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+
+<!--So now if I wan to make an area clickable and want the user to jump to new page then what I will do is assign a usemap attribute to the image, and them use a map tag(which will describe a specific area which is clickable, inside the map tag, will use the name attribute and then assign that same input as the usemap attribute in the image and the define shape and cordinates of the clickable area and assgin a href to it) -->
+
+<map name="workmap">
+
+<area shape="default" alt="Computer" href="computer.htm" target="_blank" onclick="myfunction()">
+
+</map>
+
+<!--PS: it should not be in the <map> tag.
+
+As demonstrated below, we can also run a javascript function, where we can assign an onclick funtion and excute that. -->
+
+<script>
+
+function myfunction(){
+
+	alert("You clicked on a computer.");
+
+}
+
+</script>
+
+<hr>
+
+<!--Now will apply background image to a specific para and we can do so in the followin way.
+
+We can do this to anythinf like can assign it to body, heading, or anything.
+
+-->
+
+<p style="background-image: url('img_girl.jpg')">
+
+By default, the background image will repeat itself if it is smaller than the element where it is specified, in this case the body element.
+j
+</p>
+
+<!-- To avoid the background image from repeating itself, set the background-repeat property to no-repeat.
+
+If you want the background image to cover the entire element, you can set the background-size property to cover.
+
+Also, to make sure the entire element is always covered, set the background-attachment property to fixed:
+
+	<style>
+	body {
+  	background-image: url('example_img_girl.jpg');
+  	background-repeat: no-repeat;
+    background-attachment: fixed;
+  	background-size: cover;
+	}
+</style> 
+
+-->
+
+<hr>
+
+<table class="ftable" style="width:100%">
+
+<tr>
+	<th>F Name</th>
+    <th>L Name</th>
+</tr>
+
+<tr>
+	<td>Yash</td>
+    <td>Padwani</td>
+</tr>
+
+<tr>
+	<td>Raj</td>
+    <td>Soni</td>
+</tr>
+
+<tr>
+	<td>Yash</td>
+    <td>Padwani</td>
+</tr>
+
+<tr>
+	<td>Raj</td>
+    <td>Soni</td>
+</tr>
+
+</table>
+
+<hr>
+
+<table class="stable" style="width:100%">
+<caption style="color:black; text-align:right; background-color:lightgreen"><strong>Using Caption Tag aligned right LOL</strong></caption>
+
+<tr>
+	<th colspan="2">Name</th>
+    <th>Age</th>
+</tr>
+
+<tr>
+	<th>Yash</th>
+    <th>Padwani</th>
+    <th>21</th>
+</tr>
+
+<tr>
+	<th>Dhruv</th>
+    <th>Padwani</th>
+    <th>23</th>
+</tr>
+
+</table>
+
+<!--If we want to collapse two rows under one, heading so we can do that ny assigning the number of rows we want to collapse, like we can have both f and l name under name heading. -->
+
+
+
+
+</body>
+
+
+</html>
